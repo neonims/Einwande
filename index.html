@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/favicon.svg" />
+    <link
+      rel="stylesheet"
+      href="./src/css/output.css" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <title>einwande</title>
+  </head>
+  <body>
+    <div
+      class="w-full h-fit bg-blue-300 p-2.5 justify-center flex-flow flex-col gap-10">
+      <h1
+        class="mx-auto font-bold justify-center flex text-2xl">
+        Einwande
+      </h1>
+      <select
+        id="einwand-select"
+        class="$$select mx-auto mt-2 flex text-2xl bg-gray-500 text-white font-bold justify-center border-0 rounded-lg">
+        <option disabled selected>
+          Wähle eine Einwände aus
+        </option>
+        <option value="1">
+          💬 1. Der Preis ist zu hoch / zu teuer.
+        </option>
+        <option value="2">
+          💬 2. Ich muss noch darüber nachdenken.
+        </option>
+        <option value="3">
+          💬 3. Ich möchte das zuerst mit meinem
+          Arzt besprechen.
+        </option>
+        <option value="4">
+          💬 4. Ich möchte das mit meinen
+          Angehörigen abklären.
+        </option>
+        <option value="5">
+          💬 5. Ich bin mir nicht sicher, ob das
+          Produkt wirklich qualitativ hochwertig
+          ist.
+        </option>
+        <option value="6">
+          💬 6. Welche Garantie habe ich, dass es
+          auch tatsächlich wirkt?
+        </option>
+        <option value="7">
+          💬 7. Und was, wenn das Problem später
+          wiederkommt?
+        </option>
+        <option value="8">
+          💬 8. Ich dachte, eine Packung reicht
+          völlig aus.
+        </option>
+        <option value="9">
+          💬 9. Ich möchte es erst einmal
+          ausprobieren.
+        </option>
+        <option value="10">
+          💬 10. Momentan habe ich kein Geld
+          dafür.
+        </option>
+        <option value="11">
+          💬 11. Ich habe immer noch kein Geld.
+        </option>
+        <option value="12">
+          💬 12. Ich werde schauen, ob ich es
+          irgendwo günstiger finde.
+        </option>
+        <option value="13">
+          💬 13. Lieber lebe ich mit den
+          Schmerzen, als etwas zu kaufen.
+        </option>
+        <option value="14">
+          💬 14. Ich habe bereits Medikamente /
+          Salben, die ich benutze.
+        </option>
+        <option value="15">
+          💬 15. Ist das überhaupt ein richtiges
+          Medikament? (oder nur ein
+          Nahrungsergänzungsmittel?).
+        </option>
+        <option value="16">
+          💬 16. Kann man es gleichzeitig mit
+          anderen Medikamenten oder Vitaminen
+          einnehmen?
+        </option>
+        <option value="17">
+          💬 17. Hilft es auch bei schweren bzw.
+          chronischen Problemen?
+        </option>
+        <option value="18">
+          💬 18. Ist es wirklich sicher? (z. B.
+          für die Haut bei Gelen-Gebrauch)
+        </option>
+        <option value="19">
+          💬 19. Wird es tatsächlich eine spürbare
+          Wirkung haben?
+        </option>
+        <option value="20">
+          💬 20. Kann man es jeden Tag verwenden?
+        </option>
+        <option value="21">
+          💬 21. Ich habe keine Zeit / ich möchte
+          mir das nicht anhören (Ablehnung des
+          Gesprächs).
+        </option>
+        <option value="22">
+          💬 22. Sie sind doch Betrüger, ich habe
+          im Internet Negatives über Sie gelesen
+          (Misstrauen).
+        </option>
+        <option value="23">
+          💬 23. Ich habe es mir anders überlegt
+          und möchte doch nicht bestellen.
+        </option>
+      </select>
+    </div>
+    <div
+      class="w-full h-fit bg-blue-300 p-10 justify-center flex-flow flex-col">
+      <div
+        class="mx-auto font-bold justify-center flex-flow flex-col text-2xl hidden"
+        id="1">
+        <p>
+          Ich verstehe Sie vollkommen – heutzutage
+          achtet wirklich jeder auf den Preis.
+          Genau deswegen haben wir das aktuelle
+          Angebot gemacht: Sie bekommen das
+          Präparat mit einem deutlichen
+          Preisvorteil und sichern sich die
+          Wirkung für den gesamten Zeitraum.
+        </p>
+
+        <p>
+          Viele Kunden sagen danach, dass sie froh
+          waren, gleich die ganze Kur genommen zu
+          haben, weil es sich wirklich lohnt –
+          gerade jetzt, wo die Preise überall
+          steigen.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Lassen Sie uns das gleich gemeinsam
+          sichern, solange der Rabatt noch aktiv
+          ist.
+        </p>
+      </div>
+      <div
+        class="mx-auto font-bold justify-center flex-flow flex-col text-2xl hidden"
+        id="2">
+        <p>
+          Natürlich, das ist absolut verständlich
+          – man will sicher sein, dass man das
+          Richtige tut.
+        </p>
+
+        <p>
+          Gleichzeitig möchte ich erwähnen: Das
+          heutige Angebot gilt nur kurzfristig,
+          weil es extra für unsere bestehenden
+          Kunden ist.
+        </p>
+
+        <p>
+          Sie müssen sich nicht sofort festlegen –
+          ich kann Ihnen die Bestellung heute
+          einfach unverbindlich vormerken, damit
+          Sie den Vorteil nicht verlieren.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Soll ich das für Sie so notieren?
+        </p>
+      </div>
+      <div
+        class="mx-auto font-bold justify-center flex-flow flex-col text-2xl hidden"
+        id="3">
+        <p>
+          Das ist sehr vernünftig – es ist immer
+          gut, wenn man sich ärztlich absichert.
+        </p>
+
+        <p>
+          Unsere Produkte sind allerdings keine
+          Medikamente, sondern hochwertige
+          Nahrungsergänzungsmittel mit natürlichen
+          Inhaltsstoffen, die von vielen Ärzten
+          sogar empfohlen werden, um den Körper
+          zusätzlich zu unterstützen.
+        </p>
+
+        <p>
+          Sie können also bedenkenlos beginnen,
+          und falls Ihr Arzt Rückfragen hat,
+          können wir ihm gerne die Zusammensetzung
+          zusenden.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Möchten Sie, dass ich das Produkt heute
+          noch einmal mit Rabatt vormerke, damit
+          Sie in Ruhe Rücksprache halten können?
+        </p>
+      </div>
+      <div
+        class="mx-auto font-bold justify-center flex-flow flex-col text-2xl hidden"
+        id="4">
+        <h2 style="margin-top: 0; color: #c28b00">
+          💛 Tёплый вариант
+        </h2>
+
+        <p>
+          Ich verstehe das sehr gut – solche
+          Entscheidungen bespricht man gerne mit
+          der Familie. Viele unserer Kunden machen
+          das genauso.
+        </p>
+
+        <p>
+          Sie können es ganz entspannt so sehen:
+          Es geht ja nur um eine natürliche
+          Unterstützung, ohne Risiko oder
+          Verpflichtung.
+        </p>
+
+        <p>
+          Ich kann Ihre Bestellung einfach
+          unverbindlich vormerken, damit Sie
+          später gemeinsam entscheiden können, ob
+          Sie sie nutzen möchten.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Wäre das in Ordnung für Sie?
+        </p>
+
+        <h2 style="margin-top: 0; color: #005bbb">
+          🔹 Увереннее
+        </h2>
+
+        <p>
+          Natürlich, das können Sie gerne mit
+          Ihren Angehörigen besprechen.
+        </p>
+
+        <p>
+          Ich würde nur empfehlen, das Angebot
+          heute zu sichern, weil die Sonderaktion
+          bald endet.
+        </p>
+
+        <p>
+          Wenn Sie dann gemeinsam entschieden
+          haben, können Sie jederzeit bestätigen
+          oder stornieren – so behalten Sie den
+          Vorteil.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Soll ich das gleich vormerken?
+        </p>
+      </div>
+      <div
+        class="mx-auto font-bold justify-center flex-flow flex-col text-2xl hidden"
+        id="5">
+        <h2 style="margin-top: 0; color: #c28b00">
+          💛 Тёплый вариант
+        </h2>
+
+        <p>
+          Das ist völlig nachvollziehbar – man
+          möchte schließlich sicher sein, was man
+          seinem Körper gibt.
+        </p>
+
+        <p>
+          Unsere Produkte werden in Deutschland
+          hergestellt, sind zertifiziert und von
+          unabhängigen Laboren geprüft.
+        </p>
+
+        <p>
+          Viele Kunden, die am Anfang skeptisch
+          waren, bestellen inzwischen regelmäßig,
+          weil sie sich tatsächlich wohler fühlen.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Probieren Sie es einfach aus, und Sie
+          werden selbst sehen, warum so viele
+          zufrieden sind.
+        </p>
+
+        <h2 style="margin-top: 0; color: #005bbb">
+          🔹 Увереннее
+        </h2>
+
+        <p>
+          Ich verstehe Ihre Skepsis – gerade
+          deshalb betonen wir unsere Qualität:
+          deutsche Herstellung, geprüfte
+          Inhaltsstoffe, zufriedene Stammkunden.
+        </p>
+
+        <p>
+          Wer einmal probiert, bleibt meist dabei.
+        </p>
+
+        <p>
+          Genau darum lohnt es sich, jetzt die Kur
+          mit Rabatt zu sichern – dann können Sie
+          selbst den Unterschied spüren.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Wollen wir das so eintragen?
+        </p>
+      </div>
+      <div
+        class="mx-auto font-bold justify-center flex-flow flex-col text-2xl hidden"
+        id="6">
+        <h2 style="margin-top: 0; color: #c28b00">
+          💛 Тёплый вариант (1)
+        </h2>
+
+        <p>
+          Die beste Garantie sind die Erfahrungen
+          unserer Kunden: viele berichten, dass
+          sie schon nach kurzer Zeit positive
+          Veränderungen merken.
+        </p>
+
+        <p>
+          Natürlich reagiert jeder Körper
+          individuell – aber genau deshalb
+          empfehlen wir die ganze Kur, um dem
+          Körper genug Zeit zur Regeneration zu
+          geben.
+        </p>
+
+        <p>
+          Das Schöne ist: Sie riskieren nichts –
+          Sie entscheiden selbst, ob Sie
+          fortsetzen, wenn Sie den Effekt spüren.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Möchten Sie, dass ich das gleich für Sie
+          vormerke, solange der Rabatt gilt?
+        </p>
+
+        <h2 style="margin-top: 0; color: #c28b00">
+          💛 Тёплый вариант (2)
+        </h2>
+
+        <p>
+          Ich kann gut verstehen, dass Sie eine
+          Sicherheit möchten.
+        </p>
+
+        <p>
+          Die ehrlichste Antwort ist: jeder Körper
+          reagiert individuell – aber unsere
+          Erfahrung zeigt, dass viele schon nach
+          kurzer Zeit eine positive Veränderung
+          spüren.
+        </p>
+
+        <p>
+          Wir empfehlen einfach, dem Körper die
+          Chance zu geben, sich zu regenerieren.
+        </p>
+
+        <p>
+          Wenn Sie möchten, merke ich Ihnen das
+          Angebot unverbindlich vor – so können
+          Sie es in Ruhe ausprobieren.
+        </p>
+
+        <h2 style="margin-top: 0; color: #005bbb">
+          🔹 Увереннее
+        </h2>
+
+        <p>
+          Die Wirkung kann natürlich variieren,
+          aber genau deshalb haben wir das Produkt
+          als vollständige Kur entwickelt – damit
+          der Körper genug Zeit bekommt, um zu
+          reagieren.
+        </p>
+
+        <p>
+          Die meisten Kunden berichten, dass sie
+          nach kurzer Zeit deutliche Ergebnisse
+          sehen.
+        </p>
+
+        <p>
+          Gerade jetzt gilt der Rabatt – wollen
+          wir das gleich sichern?
+        </p>
+      </div>
+      <div
+        class="mx-auto font-bold justify-center flex-flow flex-col text-2xl hidden"
+        id="7">
+        <h2 style="margin-top: 0; color: #c28b00">
+          💛 Тёплый вариант
+        </h2>
+
+        <p>
+          Das ist eine sehr berechtigte Frage –
+          viele Menschen machen sich genau darüber
+          Gedanken.
+        </p>
+
+        <p>
+          Unser Körper braucht manchmal einfach
+          etwas länger, um sich zu stabilisieren.
+        </p>
+
+        <p>
+          Darum ist die Kur so aufgebaut, dass sie
+          nicht nur kurzfristig hilft, sondern den
+          Körper auch langfristig unterstützt.
+        </p>
+
+        <p>
+          Selbst wenn sich die Symptome später
+          noch einmal zeigen, reagiert der
+          Organismus dann meist viel schneller.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Möchten Sie, dass ich Ihnen die Kur
+          heute mit Rabatt vormerke?
+        </p>
+
+        <h2 style="margin-top: 0; color: #005bbb">
+          🔹 Увереннее
+        </h2>
+
+        <p>
+          Genau darum empfehlen wir, den Körper
+          jetzt konsequent zu unterstützen – so
+          kann sich das Problem gar nicht erst
+          erneut festsetzen.
+        </p>
+
+        <p>
+          Wer die Kur komplett durchzieht, hat
+          erfahrungsgemäß länger Ruhe.
+        </p>
+
+        <p>
+          Und gerade heute bekommen Sie sie zum
+          Sonderpreis.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Sollen wir das gleich festhalten?
+        </p>
+      </div>
+      <div
+        class="mx-auto font-bold justify-center flex-flow flex-col text-2xl hidden"
+        id="8">
+        <h2 style="margin-top: 0; color: #c28b00">
+          💛 Тёплый вариант
+        </h2>
+
+        <p>
+          Das denken viele am Anfang, und das ist
+          ganz verständlich.
+        </p>
+
+        <p>
+          Eine Packung reicht oft, um erste
+          Verbesserungen zu bemerken – aber für
+          einen stabilen Effekt braucht der Körper
+          etwas mehr Zeit.
+        </p>
+
+        <p>
+          Darum ist die Kur so aufgebaut, dass
+          sich die Wirkung aufbaut und festigt.
+        </p>
+
+        <p>
+          Ich kann Ihnen den Folgekurs heute
+          günstiger vormerken, damit Sie ihn
+          haben, wenn die erste Packung zu Ende
+          ist.
+        </p>
+        <h2 style="margin-top: 0; color: #005bbb">
+          🔹 Увереннее
+        </h2>
+
+        <p>
+          Eine Packung ist ein guter Start, aber
+          der Körper baut Reserven nicht in ein
+          paar Tagen auf.
+        </p>
+
+        <p>
+          Unsere Erfahrung zeigt: Wer die ganze
+          Kur nimmt, hat nachhaltigere Ergebnisse.
+        </p>
+
+        <p>
+          Genau deswegen gibt es jetzt die
+          Sonderkondition für den zweiten Teil –
+          das ist der entscheidende Schritt, damit
+          der Effekt bleibt.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Wollen wir das gleich verlängern?
+        </p>
+      </div>
+      <div
+        class="mx-auto font-bold justify-center flex-flow flex-col text-2xl hidden"
+        id="9">
+        <h2 style="margin-top: 0; color: #c28b00">
+          💛 Тёплый вариант
+        </h2>
+
+        <p>
+          Natürlich, das ist absolut verständlich
+          – man möchte erst sehen, wie der Körper
+          reagiert.
+        </p>
+
+        <p>
+          Dafür ist die Kur ideal, weil sie sanft
+          wirkt und sich leicht in den Alltag
+          integrieren lässt.
+        </p>
+
+        <p>
+          Schon nach kurzer Zeit merken viele,
+          dass es ihnen guttut.
+        </p>
+
+        <p>
+          Ich kann Ihnen das Probepaket heute mit
+          Rabatt vormerken, damit Sie entspannt
+          starten können.
+        </p>
+
+        <h2 style="margin-top: 0; color: #005bbb">
+          🔹 Увереннее
+        </h2>
+
+        <p>
+          Das ist genau der richtige Gedanke – und
+          gerade deshalb lohnt es sich, jetzt zu
+          starten.
+        </p>
+
+        <p>
+          Nur wenn Sie es ausprobieren, können Sie
+          selbst spüren, wie gut es tut.
+        </p>
+
+        <p>
+          Und da das Angebot heute reduziert ist,
+          ist es der beste Moment zum Testen.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Soll ich das gleich für Sie eintragen?
+        </p>
+      </div>
+      <div
+        class="mx-auto font-bold justify-center flex-flow flex-col text-2xl hidden"
+        id="10">
+        <h2 style="margin-top: 0; color: #c28b00">
+          💛 Тёплый вариант
+        </h2>
+
+        <p>
+          Das verstehe ich gut – im Moment ist es
+          wirklich für viele schwierig.
+        </p>
+
+        <p>
+          Genau deswegen haben wir diese Aktion
+          gestartet, um unseren Kunden etwas
+          entgegenzukommen.
+        </p>
+
+        <p>
+          Sie müssen nicht gleich zahlen – wir
+          können die Bestellung einfach vormerken,
+          damit Sie den Vorteil behalten.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Wäre das für Sie eine Hilfe?
+        </p>
+
+        <h2 style="margin-top: 0; color: #005bbb">
+          🔹 Увереннее
+        </h2>
+
+        <p>Das verstehe ich.</p>
+
+        <p>
+          Aber gerade jetzt ist es wichtig, die
+          Gesundheit nicht aufzuschieben – der
+          Preis ist im Moment stark reduziert.
+        </p>
+
+        <p>
+          Viele Kunden sagen, dass sie froh waren,
+          sich das Angebot gesichert zu haben,
+          bevor es wieder teurer wurde.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Wollen wir das gleich reservieren?
+        </p>
+      </div>
+      <div
+        class="mx-auto font-bold justify-center flex-flow flex-col text-2xl hidden"
+        id="11">
+        <h2 style="margin-top: 0; color: #c28b00">
+          💛 Тёплый вариант
+        </h2>
+
+        <p>
+          Das ist völlig in Ordnung – ich möchte
+          Sie zu nichts drängen.
+        </p>
+
+        <p>
+          Wenn sich Ihre Situation etwas
+          entspannt, können Sie jederzeit wieder
+          von unserem Angebot profitieren.
+        </p>
+
+        <p>
+          Ich notiere Ihnen den Rabatt einfach
+          unverbindlich, damit er bestehen bleibt.
+        </p>
+
+        <p>
+          So verlieren Sie nichts, aber behalten
+          die Möglichkeit, einzusteigen.
+        </p>
+
+        <h2 style="margin-top: 0; color: #005bbb">
+          🔹 Увереннее
+        </h2>
+
+        <p>Ich verstehe das.</p>
+
+        <p>
+          Deshalb empfehle ich, das Angebot heute
+          zu sichern – Sie zahlen erst, wenn die
+          Lieferung erfolgt, und können bis dahin
+          noch entscheiden.
+        </p>
+
+        <p>
+          So bleibt der Vorteil bei Ihnen, ohne
+          Risiko.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Soll ich das so vormerken?
+        </p>
+      </div>
+      <div
+        class="mx-auto font-bold justify-center flex-flow flex-col text-2xl hidden"
+        id="12">
+        <h2 style="margin-top: 0; color: #c28b00">
+          💛 Тёплый вариант
+        </h2>
+
+        <p>
+          Das kann ich gut verstehen – man
+          vergleicht heute ja fast alles.
+        </p>
+
+        <p>
+          Ich möchte nur erwähnen, dass unser
+          Produkt direkt vom Hersteller kommt.
+        </p>
+
+        <p>
+          So können wir garantieren, dass es
+          frisch produziert, original und geprüft
+          ist.
+        </p>
+
+        <p>
+          Viele Kunden sagen, dass sie lieber
+          sicher bestellen, als irgendwo ein
+          Risiko mit Fälschungen einzugehen.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Ich kann Ihnen das Originalprodukt heute
+          mit Rabatt vormerken – möchten Sie, dass
+          ich das mache?
+        </p>
+
+        <h2 style="margin-top: 0; color: #005bbb">
+          🔹 Увереннее
+        </h2>
+
+        <p>
+          Natürlich, vergleichen ist verständlich
+          – aber bitte denken Sie daran: Bei
+          Nahrungsergänzungsmitteln zählt nicht
+          nur der Preis, sondern vor allem die
+          Qualität und Herkunft.
+        </p>
+
+        <p>
+          Hier bekommen Sie das geprüfte Original
+          mit Herstellergarantie – und genau jetzt
+          mit Sonderpreis.
+        </p>
+
+        <p
+          style="
+            font-weight: bold;
+            color: #b22222;
+          ">
+          Sollen wir das gleich sichern?
+        </p>
+      </div>
+    </div>
+    <script
+      type="module"
+      src="./src/main.js"></script>
+  </body>
+</html>
